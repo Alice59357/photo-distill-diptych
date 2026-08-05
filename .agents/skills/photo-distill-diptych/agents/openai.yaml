@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片蒸馏上下拼"
+  short_description: "把原照片与蒸馏海报自动拼成小红书三比四竖版对照成品图"
+  default_prompt: "Use $photo-distill-diptych to place this original photo above its distilled artwork in a 3:4 Xiaohongshu composition."
